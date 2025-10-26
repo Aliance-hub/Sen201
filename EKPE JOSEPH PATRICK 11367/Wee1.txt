@@ -1,0 +1,25 @@
+    Software engineering is the application of engineering principles to the creation of software. It combines computer science, project management, and engineering to build software that is:
+- Reliable
+- Maintainable
+- Scalable
+- Cost-effective
+According to the IEEE, software engineering is “the application of a systematic, disciplined, and quantifiable approach to the development, operation, and maintenance of software”.
+
+     Key Phases of Software Engineering
+- Requirements Analysis
+- Understanding what the user needs.
+- Gathering functional and non-functional requirements.
+- Design
+- Creating architecture and detailed design plans.
+- Choosing technologies, frameworks, and system structure.
+- Implementation (Coding)
+- Writing the actual code using programming languages.
+- Following best practices and coding standards.
+- Testing
+- Verifying that the software works as intended.
+- Includes unit testing, integration testing, and system testing.
+- Deployment
+- Releasing the software to users.
+- May involve cloud hosting, app stores, or internal systems.
+- Maintenance
+- Fixing bugs, updating features, and improving performance over time.
